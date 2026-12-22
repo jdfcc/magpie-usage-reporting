@@ -1,0 +1,8 @@
+node_modules/
+.tmp/
+.DS_Store
+*.log
+usage-reporting.json
+usage-reporting.json.bak*
+usage-reporting.sqlite
+usage-reporting.sqlite-*

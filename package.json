@@ -1,0 +1,38 @@
+{
+  "name": "magpie-usage-reporting",
+  "version": "0.1.0",
+  "description": "Report model-request usage for selected providers to a WellCode-compatible runtime collector",
+  "type": "module",
+  "main": "./main.mjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdfcc/magpie-usage-reporting.git"
+  },
+  "homepage": "https://github.com/jdfcc/magpie-usage-reporting",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-page"
+  ],
+  "magpie": {
+    "attempts": "./attempts.mjs",
+    "page": {
+      "title": "Usage reporting",
+      "titles": {
+        "zh": "用量上报",
+        "zh-TW": "用量上報",
+        "ja": "使用量レポート",
+        "de": "Nutzungsmeldung",
+        "ko": "사용량 보고"
+      },
+      "file": "page/index.html",
+      "service": {
+        "port": 3490,
+        "option": "port"
+      }
+    },
+    "options": {
+      "port": 3490
+    }
+  }
+}
